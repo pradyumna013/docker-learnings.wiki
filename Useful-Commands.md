@@ -15,7 +15,7 @@
  
 **Local Port Bind/Forward:** docker run -d -p 9000:80 inginx:1.23. It's should be available[ http://localhost:9000](http://localhost:9000/)
  
-**Get all containers:** docker ps -a
+**Get all containers:** docker ps -a or docker pas --all
  
 **Start stopped container:** docker start "CONTAINER_ID"/"CONTAINER_NAME"
  
