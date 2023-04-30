@@ -11,7 +11,7 @@
  
 **Get container logs:** docker logs "CONTAINER_ID"
  
-**Stop Container:** docket stop "CONTAINER_ID"
+**Stop Container:** docker stop "CONTAINER_ID"
  
 **Local Port Bind/Forward:** docker run -d -p 9000:80 inginx:1.23 It's should be available[ http://localhost:9000](http://localhost:9000/)
  
