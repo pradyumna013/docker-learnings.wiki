@@ -16,8 +16,6 @@
 **Local Port Bind/Forward:** docker run -d -p 9000:80 inginx:1.23 It's should be available[ http://localhost:9000](http://localhost:9000/)
  
 **Get all containers:** docker ps -a or docker ps --all
-
-**Build a image with tag:** docker build -t YOUR_DOCKER_ID/PROJECT_NAME:TAG_ID .
  
 **Start stopped container:** docker start "CONTAINER_ID"/"CONTAINER_NAME"
  
@@ -32,3 +30,5 @@
 **Open Shell inside a container:** docker exec -it CONTAINER_ID sh
 
 **Build an new Image:** docker build . (Make sure you are inside project root directory )
+
+**Build a image with tag:** docker build -t YOUR_DOCKER_ID/PROJECT_NAME:TAG_ID .
