@@ -28,3 +28,5 @@
 **Execute additional command in container:** docker exec -it CONTAINER_ID COMMAND
 
 **Open Shell inside a container:** docker exec -it CONTAINER_ID sh
+
+**Build an new Image:** docker build . (Make sure you are inside project root directory )
