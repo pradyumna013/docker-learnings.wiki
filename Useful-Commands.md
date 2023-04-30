@@ -24,3 +24,7 @@
 **Get container logs with name:** docker logs  my-test-container
 
 **Delete all containers:** docker system prune
+
+**Execute additional command in container:** docker exec -it CONTAINER_ID COMMAND
+
+**Execute terminal in container:** docker exec -it CONTAINER_ID sh
