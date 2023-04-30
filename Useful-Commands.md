@@ -27,4 +27,4 @@
 
 **Execute additional command in container:** docker exec -it CONTAINER_ID COMMAND
 
-**Execute terminal in container:** docker exec -it CONTAINER_ID sh
+**Open Shell inside a container:** docker exec -it CONTAINER_ID sh
