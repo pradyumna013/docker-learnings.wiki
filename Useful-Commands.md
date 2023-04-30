@@ -13,7 +13,7 @@
  
 **Stop Container:** docket stop "CONTAINER_ID"
  
-**Local Port Bind/Forward:** docker run -d -p 9000:80 inginx:1.23. It's should be available[ http://localhost:9000](http://localhost:9000/)
+**Local Port Bind/Forward:** docker run -d -p 9000:80 inginx:1.23 It's should be available[ http://localhost:9000](http://localhost:9000/)
  
 **Get all containers:** docker ps -a or docker ps --all
  
@@ -22,3 +22,5 @@
 **Create/Run container with name:** docker run --name my-test-container -d -p 9000:80 inginx:1.23
  
 **Get container logs with name:** docker logs  my-test-container
+
+**Delete all containers:** docker system prune
